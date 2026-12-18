@@ -1,15 +1,15 @@
 {
-  "buildNumber": 51,
-  "tagName": "v1.0.51",
-  "notes": "نسخه جدید ایووکو (بیلد 51) با حجم بسیار کمتر، دانلود آفلاین کتاب‌ها، تایمر هر تک‌تست، آزمون ترکیبی چندفصلی، کارنامه ۵ نوع درس و اتصال دوطرفه کتاب، شکل و تست آماده است.",
-  "apkUrl": "https://github.com/emirmayday/eivoko-web/releases/download/v1.0.51/app-release.apk",
-  "apkSha256": "f7c596775868a607f6364ccf4256cda5123e507e44e631694dca334c2b714123",
+  "buildNumber": 53,
+  "tagName": "v1.0.53",
+  "notes": "نسخه جدید ایووکو (بیلد 53): دو تم روشن و تیره با کنتراست استاندارد، نوار پایین شیشه‌ای و بازخورد لمسی، پاسخ‌برگ دیجیتال، جعبه لایتنر ۵‌خانه‌ای، نقشه مطالعه، تایمر پومودورو و ۷ اسلاید جدید.",
+  "apkUrl": "https://github.com/emirmayday/eivoko-web/releases/download/v1.0.53/app-release.apk",
+  "apkSha256": "ca5508ae8a956ba1687427f55b25e37b2bb4754f82fb2f7f8ba3684ad74455aa",
   "apkUrls": {
-    "arm64-v8a": "https://github.com/emirmayday/eivoko-web/releases/download/v1.0.51/app-arm64-v8a-release.apk",
-    "armeabi-v7a": "https://github.com/emirmayday/eivoko-web/releases/download/v1.0.51/app-armeabi-v7a-release.apk"
+    "arm64-v8a": "https://github.com/emirmayday/eivoko-web/releases/download/v1.0.53/app-arm64-v8a-release.apk",
+    "armeabi-v7a": "https://github.com/emirmayday/eivoko-web/releases/download/v1.0.53/app-armeabi-v7a-release.apk"
   },
   "apkSha256ByAbi": {
-    "arm64-v8a": "fad2b1b111f8a9c9298e96a99dd9b360c8c0d5928e4aac708b3326ca3d689db5",
-    "armeabi-v7a": "f3a00654a5259a8da0d0e5b4286c29aea218f8bcb5d2806a04f2fa97367e147e"
+    "arm64-v8a": "c6d7146872b43159dfa3cd363df3999ba0bd35bd24a1e2745299f0606f8e8fe1",
+    "armeabi-v7a": "c2f4fa6e6101146c0c24f9974f12838bc035057a61c996fa7eaad1a3d85748f8"
   }
 }
