@@ -1,15 +1,15 @@
 {
-  "buildNumber": 54,
-  "tagName": "v1.0.54",
-  "notes": "نسخه اصلاحی ایووکو (بیلد 54): رفع تداخل باکس چت Eivo AI با منوی پایین، نمایش لبه‌به‌لبه اسلایدرها و بازگشت رنگ یکدست پس‌زمینه و کارت‌ها به #FAFBFC.",
-  "apkUrl": "https://github.com/emirmayday/eivoko-web/releases/download/v1.0.54/app-release.apk",
-  "apkSha256": "3a1a908344d3a1982e1feb3683664970069c3f4aa9a3c4bc0d769769af1206f7",
+  "buildNumber": 55,
+  "tagName": "v1.0.55",
+  "notes": "نسخه جدید ایووکو (بیلد 55): ۱۰ کارت تصویری با افکت هاور برای دسترسی سریع، بنر آبی معرفی در صفحات اصلی، اصلاح تمام ۱۱ فلش RTL به سمت چپ، دکمه بازگشت اختصاصی و حاشیه خانه‌های نقشه تداوم مطالعه.",
+  "apkUrl": "https://github.com/emirmayday/eivoko-web/releases/download/v1.0.55/app-release.apk",
+  "apkSha256": "ee7e820c867e895d681b07e16c7bc9e20659bcecafb406b21afb736e2bc22d27",
   "apkUrls": {
-    "arm64-v8a": "https://github.com/emirmayday/eivoko-web/releases/download/v1.0.54/app-arm64-v8a-release.apk",
-    "armeabi-v7a": "https://github.com/emirmayday/eivoko-web/releases/download/v1.0.54/app-armeabi-v7a-release.apk"
+    "arm64-v8a": "https://github.com/emirmayday/eivoko-web/releases/download/v1.0.55/app-arm64-v8a-release.apk",
+    "armeabi-v7a": "https://github.com/emirmayday/eivoko-web/releases/download/v1.0.55/app-armeabi-v7a-release.apk"
   },
   "apkSha256ByAbi": {
-    "arm64-v8a": "d4a7820d25c7645699f8b8a27ce7a14583f0e26aa4e7259382bb5464cd11d4c5",
-    "armeabi-v7a": "3bf20e59663c3828bd97486c90f3cf3f5627ef929ceb2b7c78c50cd85257cbb4"
+    "arm64-v8a": "77b04e0c08b77bda124beaf31467d8bb306ca7a7fcdf3c0475a532c3c40e5e7f",
+    "armeabi-v7a": "4ceca45bb7cff077f78d4aa9fdd2944c5ec7989b525ecae1c9e502d95f1e2b81"
   }
 }
