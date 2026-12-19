@@ -1,15 +1,15 @@
 {
-  "buildNumber": 61,
-  "tagName": "v1.0.61",
-  "notes": "نسخه جدید ایووکو (بیلد 61): اقتصاد دوارزی ایووکوین و اسپارک، دوئل آفلاین (EVK)، استوری‌کارت ۴ قالبه، حالت شب امتحان، مرور FSRS و برنامه‌ریز خودترمیم‌گر، فلش‌کارت تصویری زیست، باس‌فایت هفتگی، چالش ۲۱ روزه، اسکواد/مشاور و فروشگاه شفاف.",
-  "apkUrl": "https://github.com/emirmayday/eivoko-web/releases/download/v1.0.61/app-release.apk",
-  "apkSha256": "af0dfdaba7df4a2cdd69bc9df69d131456c4aa233e5233fb3cd2a00728013d28",
+  "buildNumber": 64,
+  "tagName": "v1.0.64",
+  "notes": "نسخه جدید ایووکو (بیلد 64) با حجم بسیار کمتر، دانلود آفلاین کتاب‌ها، تایمر هر تک‌تست، آزمون ترکیبی چندفصلی، کارنامه ۵ نوع درس و اتصال دوطرفه کتاب، شکل و تست آماده است.",
+  "apkUrl": "https://github.com/emirmayday/eivoko-web/releases/download/v1.0.64/app-release.apk",
+  "apkSha256": "539d46930a2e2f5d017706801a5bb3282a1a237ca794ac00199be65b5eec408a",
   "apkUrls": {
-    "arm64-v8a": "https://github.com/emirmayday/eivoko-web/releases/download/v1.0.61/app-arm64-v8a-release.apk",
-    "armeabi-v7a": "https://github.com/emirmayday/eivoko-web/releases/download/v1.0.61/app-armeabi-v7a-release.apk"
+    "arm64-v8a": "https://github.com/emirmayday/eivoko-web/releases/download/v1.0.64/app-arm64-v8a-release.apk",
+    "armeabi-v7a": "https://github.com/emirmayday/eivoko-web/releases/download/v1.0.64/app-armeabi-v7a-release.apk"
   },
   "apkSha256ByAbi": {
-    "arm64-v8a": "26a006de7c5cab0da24763954f3bfbd64a4cc4f5d7c7c8b0c1897d24976aa925",
-    "armeabi-v7a": "3d77d61950a04a2873879bc43df4a096eb32c81d2b124ef9d4b9acdbc1164112"
+    "arm64-v8a": "193a27c6bc47c291582d6475be774422c7ab4603a27d18ef504f2294c6d66a06",
+    "armeabi-v7a": "1ccebecc07aae235ef4833c42be3ab850c1f237ed7a98690a228b92fead4c37a"
   }
 }
